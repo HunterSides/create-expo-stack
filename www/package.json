@@ -42,7 +42,7 @@
     "@types/react": "^18.2.33",
     "@types/react-dom": "^18.2.14",
     "asciinema-player": "^3.6.1",
-    "astro": "^4.10.2",
+    "astro": "^6.0.8",
     "eslint": "^8.53.0",
     "eslint-plugin-astro": "^0.29.1",
     "hast-util-from-html": "^2.0.1",
